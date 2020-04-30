@@ -1,4 +1,3 @@
-## Revistas tecnológicas
 
 
 [MIT Technology Review](https://www.technologyreview.com/)
