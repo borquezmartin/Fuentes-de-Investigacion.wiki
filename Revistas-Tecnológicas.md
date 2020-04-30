@@ -1,7 +1,6 @@
 
-> Revista Tecnológica del MIT
->
->[MIT Technology Review](https://www.technologyreview.com/) 
+> Revista Tecnológica del MIT          
+[MIT Technology Review](https://www.technologyreview.com/) 
 
 > Revista Estadounidense  
 [WIRED](https://www.wired.com/)
