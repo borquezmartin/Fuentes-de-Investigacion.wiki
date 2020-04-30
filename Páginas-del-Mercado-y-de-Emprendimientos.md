@@ -1,10 +1,11 @@
+>[Singularity University](https://su.org)
 
-[Market Research](https://www.marketresearch.com)
+>[Market Research](https://www.marketresearch.com)
 
-[Innovación.cl](http://www.innovacion.cl)
+>[Innovación.cl](http://www.innovacion.cl)
 
-[BetaList](https://betalist.com)
+>[BetaList](https://betalist.com)
 
-[Singularity University](https://su.org)
+>[Fast Company](https://www.fastcompany.com)
 
-[Google Startup](https://startup.google.com/intl/es/)
+>[Google Startup](https://startup.google.com/intl/es/)
