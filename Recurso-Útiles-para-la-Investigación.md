@@ -11,7 +11,6 @@ Libros en formato EPUB y PDF.
 
 
 ## Revistas tecnológicas
-![miniatura|500px](https://upload.wikimedia.org/wikipedia/commons/5/58/Technology_Review_logo.png)
 
 
 [MIT Technology Review](https://www.technologyreview.com/)
