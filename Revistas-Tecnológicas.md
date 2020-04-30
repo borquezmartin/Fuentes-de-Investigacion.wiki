@@ -5,7 +5,6 @@ Revista Tecnológica de Massachusetts Institute of Technology
 <img src="https://upload.wikimedia.org/wikipedia/commons/5/58/Technology_Review_logo.png" 
 width="100" height="50" alt="" align="">  
 
----
 
 
 > [WIRED](https://www.wired.com/)  
