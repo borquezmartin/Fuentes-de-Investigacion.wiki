@@ -1,0 +1,12 @@
+* [Home](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki)
+* [Libros en general](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Libros-en-general)
+* [Revistas Tecnológicas](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Revistas-Tecnológicas)
+* [Páginas Académicas](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Revistas-o-Páginas-Académicas)
+* [Páginas de Interés](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Páginas-de-Interés-o-Divulgación)
+* [Personas Destacadas](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Páginas-de-Personas-Destacadas)
+* [Páginas de Mercado y Emprendimiento](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Páginas-del-Mercado-y-de-Emprendimientos)
+* [Páginas de Patentes](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Páginas-de-Patentes)
+* [Páginas Jurídicas](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Pag%C3%ADnas-juridicas)
+
+
+
