@@ -1,5 +1,3 @@
-# Recursos Útiles para la Investigación  🔎
-
 ## Libros en general  
 [Archive](https://archive.org/details/texts?&sort=-downloads&page=2):
 Libros electronicos, textos, articulos, etc. (Liberados después durante la pandemia del Covid-19)
@@ -13,6 +11,9 @@ Libros en formato EPUB y PDF.
 
 
 ## Revistas tecnológicas
+![miniatura|500px](https://upload.wikimedia.org/wikipedia/commons/5/58/Technology_Review_logo.png)
+
+
 [MIT Technology Review](https://www.technologyreview.com/)
 
 
