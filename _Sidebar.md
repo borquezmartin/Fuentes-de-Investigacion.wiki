@@ -9,6 +9,7 @@
 
 #### Páginas de Interés
 * [Charlas](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Páginas-de-Interés-o-Divulgación)
+* [Clases & Tutoriales](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Clases-&-Tutoriales)
 * [Personas Destacadas](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Páginas-de-Personas-Destacadas)
 * [Páginas Jurídicas](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Pag%C3%ADnas-juridicas)
 
