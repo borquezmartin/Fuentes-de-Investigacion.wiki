@@ -18,7 +18,7 @@ Videos de divulgación matemática
 Videos de divulgación científica
 
 >[Marte 19](https://www.youtube.com/user/MARTEeducacion/videos)   
-Video de divulgación filosófica.
+Videos de divulgación filosófica.
 
 >[Play Junior](https://www.youtube.com/channel/UCC5ki2zzpPL4mWr3bwxF-Bw/featured)  
 Videos de divulgación de cultura y filosofía
