@@ -1,0 +1,9 @@
+>[Pandas](https://www.youtube.com/playlist?list=PLeo1K3hjS3uuASpe-1LjfG5f14Bnozjwy)  
+Tutorial de la libreria de Pyhton pandas. Data Analysis
+
+
+>[SQL](https://www.youtube.com/playlist?list=PLU8oAlHdN5Bmx-LChV4K3MbHrpZKefNwn)  
+Clases del lenguaje de programación SQL. Manejo de bases de datos.
+
+>[Customer Interviews](https://www.youtube.com/playlist?list=PLPENX6qYXRfGujO-4D-tozlKkKK9L3l0H)   
+Consejos de como abordar las entrevistas con clientes.
