@@ -1,6 +1,15 @@
-[Cursos Harvard](https://online-learning.harvard.edu/catalog)   
+>[Cursos Harvard](https://www.edx.org/es/school/harvardx)    
 Cursos online que ofrece Harvard, varios gratuitos en su curso, pero todos pagados en su certificación.
 
+>[Cursos MIT](https://www.edx.org/es/school/mitx)   
+Cursos online gratuitos del MIT.
+
+>[Cursos Berkeley](https://www.edx.org/es/school/uc-berkeleyx)   
+Cursos online gratuitos de Berkeley. 
+
+>[Cursos de Stanford](https://www.edx.org/es/school/stanfordonline)     
+Cursos online gratuitos de Stanford.
+ 
 >[Pandas](https://www.youtube.com/playlist?list=PLeo1K3hjS3uuASpe-1LjfG5f14Bnozjwy)  
 Tutorial de la libreria de Pyhton pandas. Data Analysis
 >[SQL](https://www.youtube.com/playlist?list=PLU8oAlHdN5Bmx-LChV4K3MbHrpZKefNwn)  
