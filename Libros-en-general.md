@@ -4,6 +4,9 @@ Libros electronicos, textos, articulos, etc. (Liberados después durante la pand
 >[Library Genesis](http://gen.lib.rus.ec)   
 Libros, articulos científicos, revistas, etc. 
 
-
 >[Lectulandia](https://www.lectulandia.co)  
 Libros en formato EPUB y PDF.
+
+>[InfoLibros](https://infolibros.org)   
+Selección de libros, sobretodo introductorios, de distintas temáticas. Todos disponibles en pdf
+
