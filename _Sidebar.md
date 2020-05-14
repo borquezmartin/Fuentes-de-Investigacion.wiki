@@ -14,6 +14,5 @@
 * [Páginas Jurídicas](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Pag%C3%ADnas-juridicas)
 
 ### Herramientas Varias
-
-
+*[LaTex](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/LaTex)
 
