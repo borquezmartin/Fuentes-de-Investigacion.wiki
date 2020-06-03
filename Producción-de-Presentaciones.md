@@ -1,0 +1,13 @@
+>[Canva](https://www.canva.com/)  
+Plantillas y recursos para presentaciones, publicaciones y otras.
+
+>[Genially](https://www.genial.ly/es)
+
+>[Keynote]()
+Aplicación para hacer presentaciones.
+
+>[Powtoon](https://www.powtoon.com/)     
+Herramienta para generar video presentaciones
+
+>[VideoScribe](videoscribe.co/en/)       
+Software para crear video presentaciones
