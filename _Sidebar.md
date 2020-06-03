@@ -16,5 +16,5 @@
 #### Herramientas Varias
 * [Producción de Textos](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Producci%C3%B3n-de-Textos)
 * [LaTex](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/LaTex)
-* [Producción de Presentaciones](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Producci%C3%B3n-de-Presentaciones)
+* [Presentaciones](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Producci%C3%B3n-de-Presentaciones)
 
