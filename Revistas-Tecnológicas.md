@@ -12,6 +12,7 @@ Revista Tecnológica Estadounidense
 width="100" height="50" alt="" align="right">   
 
 --
+>[eCorner](https://ecorner.stanford.edu/articles/)
 
    ---
 
