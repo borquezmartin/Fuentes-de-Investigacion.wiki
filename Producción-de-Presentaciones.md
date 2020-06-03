@@ -1,10 +1,10 @@
->[Canva](https://www.canva.com/)  
+>[Canva](https://www.canva.com/)   
 Plantillas y recursos para presentaciones, publicaciones y otras.
 
->[Genially](https://www.genial.ly/es)
+>[Genially](https://www.genial.ly/es)  
 Herramienta para crear presentaciones.
 
->[Keynote]()  
+>[Keynote]()     
 Aplicación para hacer presentaciones.
 
 >[Powtoon](https://www.powtoon.com/)           
