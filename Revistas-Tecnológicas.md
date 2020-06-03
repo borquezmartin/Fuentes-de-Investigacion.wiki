@@ -13,7 +13,7 @@ width="100" height="50" alt="" align="right">
 
 --
 >[eCorner](https://ecorner.stanford.edu/articles/)     
-Página de investigación y emprendimiento de la Universidad de Standford
+Página de investigación y emprendimiento de Standford University
    ---
 
 
