@@ -2,12 +2,13 @@
 Plantillas y recursos para presentaciones, publicaciones y otras.
 
 >[Genially](https://www.genial.ly/es)
+Herramienta para crear presentaciones.
 
->[Keynote]()
+>[Keynote]()  
 Aplicación para hacer presentaciones.
 
->[Powtoon](https://www.powtoon.com/)     
+>[Powtoon](https://www.powtoon.com/)           
 Herramienta para generar video presentaciones
 
->[VideoScribe](videoscribe.co/en/)       
+>[VideoScribe](videoscribe.co/en/)           
 Software para crear video presentaciones
