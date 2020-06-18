@@ -1,3 +1,6 @@
+>**[Slidesgo](https://slidesgo.com/es/)**    
+Plantillas para presentaciones.
+
 >**[Canva](https://www.canva.com/)**    
 Plantillas y recursos para presentaciones, publicaciones y otras.
 
