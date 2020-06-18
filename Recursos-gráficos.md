@@ -1,7 +1,7 @@
->[Miro](https://miro.com/)   
+>**[Miro](https://miro.com/)**   
 Plataforma para la creación de mapas conceptuales, canvas, entre otros.
 
->[Flaticon](https://www.flaticon.com/)   
+>**[Flaticon](https://www.flaticon.com/)**   
 Página de iconos.
 
 >[The Noun Project](https://thenounproject.com/)    
