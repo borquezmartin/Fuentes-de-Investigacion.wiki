@@ -1,7 +1,7 @@
->[Canva](https://www.canva.com/)   
+>**[Canva](https://www.canva.com/)**    
 Plantillas y recursos para presentaciones, publicaciones y otras.
 
->[Slides Carnaval](https://www.slidescarnival.com/es)   
+>**[Slides Carnaval](https://www.slidescarnival.com/es)**   
 Plantillas para presentaciones.
 
 >[Genially](https://www.genial.ly/es)  
