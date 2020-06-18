@@ -17,5 +17,4 @@
 * [Producción de Textos](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Producci%C3%B3n-de-Textos)
 * [LaTex](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/LaTex)
 * [Presentaciones](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Producci%C3%B3n-de-Presentaciones)
-* [Producción de esquemas](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Creaci%C3%B3n-de-Esquemas)
-
+* [Recursos Gráficos](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Recursos-gr%C3%A1ficos)
