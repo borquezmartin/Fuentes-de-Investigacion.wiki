@@ -1,11 +1,20 @@
->[Flaticon](https://www.flaticon.com/)
+>[Miro](https://miro.com/)   
+Plataforma para la creación de mapas conceptuales, canvas, entre otros.
 
->[The Noun Project](https://thenounproject.com/)
+>[Flaticon](https://www.flaticon.com/)   
+Página de iconos.
 
->[Pixibay](https://pixabay.com/es/)
+>[The Noun Project](https://thenounproject.com/)    
+Página de iconos.
 
->[Unsplash](https://unsplash.com/)
+>[Pixibay](https://pixabay.com/es/)   
+Página de imágenes.
 
->[Pexels](https://www.pexels.com/es-es/)
+>[Unsplash](https://unsplash.com/)      
+Página de imágenes
 
->[Freepik](https://www.freepik.es/)
+>[Pexels](https://www.pexels.com/es-es/)   
+Página de fotos.
+
+>[Freepik](https://www.freepik.es/)     
+Página de imagenes.
