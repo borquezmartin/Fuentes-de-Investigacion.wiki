@@ -1,6 +1,9 @@
 >[Canva](https://www.canva.com/)   
 Plantillas y recursos para presentaciones, publicaciones y otras.
 
+>[Slides Carnaval](https://www.slidescarnival.com/es)   
+Plantillas para presentaciones.
+
 >[Genially](https://www.genial.ly/es)  
 Herramienta para crear presentaciones.
 
