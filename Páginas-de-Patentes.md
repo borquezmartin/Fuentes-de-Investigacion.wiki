@@ -1,7 +1,7 @@
 >[The Lens](https://www.lens.org)   
 Marcas y Patentes a nivel mundial.
 
->[WIPO](https://www.wipo.int/portal/en/index.html)   
+>[WIPO](https://patentscope.wipo.int/search/en/search.jsf)   
 World Intellectual Property Organization is the global forum for intellectual property (IP) services, policy, information and cooperation. We are a self-funding agency of the United Nations, with 193 member states.
 
 >[INAPI](https://www.inapi.cl)   
