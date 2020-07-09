@@ -7,3 +7,6 @@ Investigador de psicología del comportamiento económico.
 
 >[Maurice Conti](mauriceconti.com)      
 Investigador y divulgador de innovación tecnológica orientada en el Machine Learning y Robótica avanzada.
+
+>[Tomas Zegard](https://zegard.com/)      
+Investigador de ingeniería estructural y mecánica computacional.
