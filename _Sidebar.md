@@ -2,18 +2,18 @@
 * [Páginas Académicas](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Revistas-o-Páginas-Académicas)
 * [Bases de datos](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Bases-de-datos)
 
-### Tecnología & Emprendimiento
+## Tecnología & Emprendimiento
 * [Revistas Tecnológicas](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Revistas-Tecnológicas)
 * [Páginas de Patentes](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Páginas-de-Patentes)
 * [Páginas de Mercado y Emprendimiento](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Páginas-del-Mercado-y-de-Emprendimientos)
 
-### Páginas de Interés
+## Páginas de Interés
 * [Charlas](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Páginas-de-Interés-o-Divulgación)
 * [Clases & Tutoriales](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Clases-&-Tutoriales)
 * [Páginas Jurídicas](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Pag%C3%ADnas-juridicas)
 * [Personas Destacadas](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Páginas-de-Personas-Destacadas)
 
-### Herramientas Varias
+## Herramientas Varias
 * [LaTex](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/LaTex)
 * [Presentaciones](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Producci%C3%B3n-de-Presentaciones)
 * [Recursos Gráficos](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Recursos-gr%C3%A1ficos)
