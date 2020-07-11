@@ -1,12 +1,27 @@
 >**[Miro](https://miro.com/)**   
 Plataforma para la creación de mapas conceptuales, canvas, entre otros.
 
+## Tipografía
+
+>[Google fonts](https://fonts.google.com/)     
+Fuentes disponibles para usar en documentos de google y otros.
+
+>[Font In Use](https://fontsinuse.com/)     
+Ejemplos de fuentes y sus distintos usos.
+
+>[DaFont](https://www.dafont.com/es/)     
+Página de fuentes gratuitas
+
+
+## Íconos 
+
 >**[Flaticon](https://www.flaticon.com/)**   
 Página de iconos.
 
 >[The Noun Project](https://thenounproject.com/)    
 Página de iconos.
 
+## Imágenes
 >[Pixibay](https://pixabay.com/es/)   
 Página de imágenes.
 
