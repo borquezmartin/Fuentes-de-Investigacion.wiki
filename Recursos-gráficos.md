@@ -3,7 +3,7 @@ Plataforma para la creación de mapas conceptuales, canvas, entre otros.
 
 ## Tipografía
 
->[Google fonts](https://fonts.google.com/)     
+>[**Google fonts**](https://fonts.google.com/)     
 Fuentes disponibles para usar en documentos de google y otros.
 
 >[Font In Use](https://fontsinuse.com/)     
@@ -12,6 +12,8 @@ Ejemplos de fuentes y sus distintos usos.
 >[DaFont](https://www.dafont.com/es/)     
 Página de fuentes gratuitas
 
+>[Font Pairings](https://fontpairings.bypeople.com/)      
+Herramienta interactiva para probar fuentes.
 
 ## Íconos 
 
@@ -33,3 +35,10 @@ Página de fotos.
 
 >[Freepik](https://www.freepik.es/)     
 Página de imagenes.
+
+
+## Ejemplos e inspiración
+>[Pinterest](https://www.pinterest.cl/)
+
+>[Artify](https://www.artify.co/gallery)   
+Galería de arte virtual con editor.
