@@ -11,6 +11,8 @@ Libros en formato EPUB y PDF.
 Selección de libros, sobretodo introductorios, de distintas temáticas. Todos disponibles en pdf
 
 ## Librerías
+>[Book Depository](https://www.bookdepository.com/es/)
+
 >[**BUSCALIBRE**](https://www.buscalibre.cl/)
 
 >[Catalonia](https://www.libreriacatalonia.cl/)    
