@@ -10,3 +10,16 @@ Libros en formato EPUB y PDF.
 >[InfoLibros](https://infolibros.org)   
 Selección de libros, sobretodo introductorios, de distintas temáticas. Todos disponibles en pdf
 
+## Librerías
+
+>[Catalonia](https://www.libreriacatalonia.cl/)    
+
+>[Contrapunto](https://contrapunto.cl/)     
+
+>[Altamira](https://servicios.ryasa.cl/ECommerceAltamira/Home.aspx)    
+
+>[Librería Chilena](https://www.lachilenalibros.cl/)
+
+>[Feria Chilena del libro](https://www.feriachilenadellibro.cl/)   
+
+>[Antártica](https://www.antartica.cl/antartica/index.jsp)   
