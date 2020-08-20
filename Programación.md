@@ -1,2 +1,18 @@
 > [Terminal](http://www.ibio.cl/lista-de-comandos-utiles-para-la-terminal-de-linux-bash/)     
 Comando básicos para el uso de la terminal
+
+>[Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+Guía referencial de Markdown
+
+# Python
+
+>[PEP 8]()  
+Guía de estilo para programar en Python
+
+### Librerías 
+
+>[os](https://docs.python.org/3.7/library/os.html)   
+Librería para el manejo de paths
+
+>[pandas](https://pandas.pydata.org/pandas-docs/stable/)   
+Librería para el análisis de datos.
