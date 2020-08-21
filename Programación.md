@@ -20,3 +20,6 @@ Librería para el manejo de paths
 
 >[pandas](https://pandas.pydata.org/pandas-docs/stable/)   
 Librería para el análisis de datos.
+
+>[python-netflix](https://pypi.org/project/python-netflix/)     
+Librería para conectarse con la API de Netflix-
