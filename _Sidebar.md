@@ -8,6 +8,8 @@
 * [Revistas Tecnológicas](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Revistas-Tecnológicas)
 * [Páginas de Patentes](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Páginas-de-Patentes)
 * [Páginas de Mercado y Emprendimiento](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Páginas-del-Mercado-y-de-Emprendimientos)
+* [Empresas de interés](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Empresas-de-inter%C3%A9s)
+
 
 ## Páginas de Interés
 * [Charlas](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Páginas-de-Interés-o-Divulgación)
