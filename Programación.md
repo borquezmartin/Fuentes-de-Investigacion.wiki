@@ -18,6 +18,9 @@ Guía de estilo para programar en Python
 >[os](https://docs.python.org/3.7/library/os.html)   
 Librería para el manejo de paths
 
+>[random](https://docs.python.org/3.7/library/random.html).  
+Librería para la generación de números y secuencias aleatorias.
+
 >[pandas](https://pandas.pydata.org/pandas-docs/stable/)   
 Librería para el análisis de datos.
 
