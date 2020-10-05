@@ -13,8 +13,8 @@ Comandos básicos de git.
 >[PEP 8](https://www.python.org/dev/peps/pep-0008/)  
 Guía de estilo para programar en Python
 
->[Built-in](https://docs.python.org/3.7/library/functions.html)
-Funciones implementadas en python.
+>[Funciones Built-in](https://docs.python.org/3.7/library/functions.html)    
+Funciones que ya vienen implementadas en python.
 
 ### Librerías 
 
