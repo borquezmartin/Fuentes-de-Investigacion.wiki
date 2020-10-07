@@ -21,6 +21,9 @@ Funciones que ya vienen implementadas en python.
 >[os](https://docs.python.org/3.7/library/os.html)   
 Librería para el manejo de paths
 
+>[threading](https://docs.python.org/3/library/threading.html#lock-objects)  
+Librería para crear y usar distintos hilos. Hilos: sección de código que se ejecutan de manera simultanea.
+
 >[random](https://docs.python.org/3.7/library/random.html)     
 Librería para la generación de números y secuencias aleatorias.
 
