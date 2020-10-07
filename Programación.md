@@ -27,23 +27,23 @@ Librería para crear y usar distintos hilos. Hilos: sección de código que se e
 >[random](https://docs.python.org/3.7/library/random.html)     
 Librería para la generación de números y secuencias aleatorias.
 
->[pandas](https://pandas.pydata.org/pandas-docs/stable/)   
+>[pandas](https://pandas.pydata.org/pandas-docs/stable/)              
+Librería para el análisis de datos. 
+
+>[scikit](https://scikit-learn.org/stable/user_guide.html)        
 Librería para el análisis de datos.
 
->[scikit](https://scikit-learn.org/stable/user_guide.html)   
+>[numpy](https://numpy.org/doc/stable/)    
 Librería para el análisis de datos.
 
->[numpy](https://numpy.org/doc/stable/)
+>[matplotlib](https://matplotlib.org/contents.html)     
 Librería para el análisis de datos.
 
->[matplotlib](https://matplotlib.org/contents.html)
-Librería para el análisis de datos.
-
->[seaborn](https://seaborn.pydata.org/)
+>[seaborn](https://seaborn.pydata.org/)       
 Librería para el análisis de datos.
 
 #### Librerias para APIs
->[python-netflix](https://pypi.org/project/python-netflix/)     
+>[python-netflix](https://pypi.org/project/python-netflix/)       
 Librería para conectarse con la API de Netflix.
 
 
@@ -71,3 +71,7 @@ Librería para conectarse con la API de Netflix.
 * io
 * re
 * sqlite3
+
+
+# R
+
