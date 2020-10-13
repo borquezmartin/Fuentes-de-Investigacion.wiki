@@ -27,6 +27,9 @@ Librería para crear y usar distintos hilos. Hilos: sección de código que se e
 >[random](https://docs.python.org/3.7/library/random.html)     
 Librería para la generación de números y secuencias aleatorias.
 
+>[PyQt5](https://www.riverbankcomputing.com/static/Docs/PyQt5/index.html)          
+Librería para GUI.
+
 >[pandas](https://pandas.pydata.org/pandas-docs/stable/)              
 Librería para el análisis de datos. 
 
