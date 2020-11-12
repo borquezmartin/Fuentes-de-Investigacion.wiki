@@ -30,7 +30,7 @@ Librería para la generación de números y secuencias aleatorias.
 >[string](https://docs.python.org/3/library/string.html).    
 Librería para el uso de strings.
 
-[json](https://docs.python.org/3.7/library/json.html#encoders-and-decoders)           
+>[json](https://docs.python.org/3.7/library/json.html#encoders-and-decoders)           
 Librería para serializar.
 
 >[pickle](https://docs.python.org/3/library/pickle.html)     
