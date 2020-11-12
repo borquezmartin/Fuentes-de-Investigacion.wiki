@@ -27,6 +27,15 @@ Librería para crear y usar distintos hilos. Hilos: sección de código que se e
 >[random](https://docs.python.org/3.7/library/random.html)     
 Librería para la generación de números y secuencias aleatorias.
 
+>[string](https://docs.python.org/3/library/string.html).    
+Librería para el uso de strings.
+
+>[pickle](https://docs.python.org/3/library/pickle.html)     
+Librería para serializar.
+
+>[io](https://docs.python.org/3/library/io.html)   
+Librería para trabajar con archivos y flujos.
+
 >[PyQt5](https://www.riverbankcomputing.com/static/Docs/PyQt5/index.html)          
 Librería para GUI.
 
