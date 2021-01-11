@@ -7,6 +7,11 @@ Guía referencial de Markdown
 >[git](https://gist.github.com/dasdo/9ff71c5c0efa037441b6)   
 Comandos básicos de git.
 
+# R
+>[Graphical Parameters](https://www.statmethods.net/advgraphs/parameters.html)     
+Parámetros de los gráficos
+
+
 
 # Python
 
