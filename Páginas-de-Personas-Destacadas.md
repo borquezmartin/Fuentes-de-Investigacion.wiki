@@ -10,3 +10,6 @@ Investigador y divulgador de innovación tecnológica orientada en el Machine Le
 
 >[Tomas Zegard](https://zegard.com/)      
 Investigador de ingeniería estructural y mecánica computacional.
+
+>[Peter Sandman](https://www.psandman.com/index.htm)   
+Experto en comunicación de riesgos
