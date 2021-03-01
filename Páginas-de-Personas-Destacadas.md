@@ -13,3 +13,6 @@ Investigador de ingeniería estructural y mecánica computacional.
 
 >[Peter Sandman](https://www.psandman.com/index.htm)   
 Experto en comunicación de riesgos
+
+>[Steven Pinker](https://stevenpinker.com/)       
+Psicologo Cognitivo
