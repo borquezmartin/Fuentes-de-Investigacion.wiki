@@ -6,6 +6,11 @@ Plataforma para la creación de mapas conceptuales, canvas, entre otros.
 >**[Google Data Studio](https://datastudio.google.com/u/0/navigation/reporting)**      
 Herramienta de visualización de datos gratuita
 
+
+Revisar:
+- https://www.pcmag.com/news/10-free-data-visualization-tools
+- https://blog.flexmr.net/the-10-best-free-data-visualisation-tools
+
 ## Tipografía
 
 >[**Google fonts**](https://fonts.google.com/)     
