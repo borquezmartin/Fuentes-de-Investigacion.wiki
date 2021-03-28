@@ -1,6 +1,11 @@
 >**[Miro](https://miro.com/)**   
 Plataforma para la creación de mapas conceptuales, canvas, entre otros.
 
+## Visualización de datos
+
+>**[Google Data Studio](https://datastudio.google.com/u/0/navigation/reporting)**      
+Herramienta de visualización de datos gratuita
+
 ## Tipografía
 
 >[**Google fonts**](https://fonts.google.com/)     
