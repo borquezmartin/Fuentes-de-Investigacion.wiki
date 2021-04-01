@@ -9,3 +9,6 @@
 >[Fast Company](https://www.fastcompany.com)
 
 >[Google Startup](https://startup.google.com/intl/es/)
+
+
+https://www.entrepreneur.com/ 
