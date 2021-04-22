@@ -1,14 +1,4 @@
-> [Terminal](http://www.ibio.cl/lista-de-comandos-utiles-para-la-terminal-de-linux-bash/)     
-Comando básicos para el uso de la terminal
-
->[Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)  
-Guía referencial de Markdown
-
->[git](https://gist.github.com/dasdo/9ff71c5c0efa037441b6)   
-Comandos básicos de git.
-
-
-# Python
+## General
 
 >[PEP 8](https://www.python.org/dev/peps/pep-0008/)  
 Guía de estilo para programar en Python
@@ -16,7 +6,11 @@ Guía de estilo para programar en Python
 >[Funciones Built-in](https://docs.python.org/3.7/library/functions.html)    
 Funciones que ya vienen implementadas en python.
 
-### Librerías 
+## Cursos & tutoriales
+>[Pandas](https://www.youtube.com/playlist?list=PLeo1K3hjS3uuASpe-1LjfG5f14Bnozjwy)  
+Tutorial de la libreria de Pyhton pandas. Data Analysis 
+
+## Librerías 
 
 >[os](https://docs.python.org/3.7/library/os.html)   
 Librería para el manejo de paths
@@ -86,4 +80,15 @@ Librería para conectarse con la API de Netflix.
 * io
 * re
 * sqlite3
+
+
+## Extras
+> [Terminal](http://www.ibio.cl/lista-de-comandos-utiles-para-la-terminal-de-linux-bash/)     
+Comando básicos para el uso de la terminal
+
+>[Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)  
+Guía referencial de Markdown
+
+>[git](https://gist.github.com/dasdo/9ff71c5c0efa037441b6)   
+Comandos básicos de git.
 
