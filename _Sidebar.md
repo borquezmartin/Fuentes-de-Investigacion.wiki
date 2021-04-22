@@ -12,6 +12,8 @@
 
 ## Programación
 * [Python](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Programaci%C3%B3n)
+* [R](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/R)
+* [php]()
 
 ## Páginas de Interés
 * [Charlas](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Páginas-de-Interés-o-Divulgación)
