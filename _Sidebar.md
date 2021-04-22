@@ -11,7 +11,7 @@
 * [Empresas de interés](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Empresas-de-inter%C3%A9s)
 
 ## Programación
-* [Python](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Programaci%C3%B3n)
+* [Python](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Python)
 * [R](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/R)
 * [php]()
 
