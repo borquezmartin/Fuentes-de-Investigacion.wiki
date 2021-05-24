@@ -16,3 +16,8 @@ Experto en comunicación de riesgos
 
 >[Steven Pinker](https://stevenpinker.com/)       
 Psicologo Cognitivo
+
+
+Michael Hammer
+
+Ken Robinson
