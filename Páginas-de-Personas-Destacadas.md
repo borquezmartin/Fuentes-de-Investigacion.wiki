@@ -22,4 +22,4 @@ Michael Hammer
 
 Ken Robinson
 
-Noah Hararari
+Noah Harari
