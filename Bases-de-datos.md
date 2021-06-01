@@ -6,3 +6,11 @@ Bases de datos de Harvard.
 
 >[Stadista](https://es.statista.com/).   
 Empresa dedicada al análisis y visualización de estadisticas.
+
+http://energiaabierta.cl/
+
+https://es.datachile.io/
+
+https://www.mass.gov/
+
+https://opengov.com/products/open-data/open-data-portal
