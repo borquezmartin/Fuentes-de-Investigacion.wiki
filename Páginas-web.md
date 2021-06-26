@@ -7,6 +7,9 @@
 ## Ruby
 Investigar Rails
 
+## Django
+Es un framework de desarrollo web en python
+
 ### Bootstrap
 >[Bootstrap](https://getbootstrap.com/docs/5.0/getting-started/introduction/)  
 Documentación de Bootstrap
