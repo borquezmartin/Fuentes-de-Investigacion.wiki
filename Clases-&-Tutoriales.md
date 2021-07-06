@@ -22,3 +22,7 @@ Consejos de como abordar las entrevistas con clientes.
 Tutoriales de como usar Adobe InDesign
 
 >[Material de clases del MIT](https://ocw.mit.edu/educator/index.htm?utm_source=openlearning&utm_medium=ocwpage#)
+
+
+>[Curso mis amigos muertos](https://www.filosofers.com/course/mis-amigos-muertos-completo/)   
+Curso de filosofía
