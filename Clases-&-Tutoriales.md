@@ -16,6 +16,14 @@ Tutorial de la libreria de Pyhton pandas. Data Analysis
 Clases del lenguaje de programación SQL. Manejo de bases de datos.
 
 >[Customer Interviews](https://www.youtube.com/playlist?list=PLPENX6qYXRfGujO-4D-tozlKkKK9L3l0H)   
+
+
+https://teleduc.uc.cl/curso/herramientas-para-la-gestion-de-proyectos-aplicando-metodologias-agiles-y-lean/?utm_source=sendinblue&utm_campaign=Envio_BBDD_Seguimiento_completa_-_Teleduc_080721&utm_medium=email#
+
+https://teleduc.uc.cl/curso/gestion-presupuestaria-contabilidad-gubernamental-y-nicsp-en-el-sector-publico-chileno/?utm_source=sendinblue&utm_campaign=Envio_BBDD_Seguimiento_completa_-_Teleduc_080721&utm_medium=email
+
+https://teleduc.uc.cl/curso/herramientas-para-la-gestion-de-proyectos-aplicando-metodologias-agiles-y-lean/?utm_source=sendinblue&utm_campaign=Envio_BBDD_Seguimiento_completa_-_Teleduc_080721&utm_medium=email#
+
 Consejos de como abordar las entrevistas con clientes.
 
 >[Adobe InDesign](https://www.youtube.com/playlist?list=PLk1a7GV9V43sPF9GOG0CEf8yMQyopz9yB)  
