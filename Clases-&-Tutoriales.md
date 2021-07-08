@@ -31,9 +31,9 @@ Curso de filosofía
 >[Gestion de proyectos aplicando metodologias agiles y lean](https://teleduc.uc.cl/curso/herramientas-para-la-gestion-de-proyectos-aplicando-metodologias-agiles-y-lean/?utm_source=sendinblue&utm_campaign=Envio_BBDD_Seguimiento_completa_-_Teleduc_080721&utm_medium=email#)   
 Curso UC (Revisar los contenidos)
 
->[Gestión presupuestaria contabilidad gubernamental](https://teleduc.uc.cl/curso/gestion-presupuestaria-contabilidad-gubernamental-y-nicsp-en-el-sector-publico-chileno/?utm_source=sendinblue&utm_campaign=Envio_BBDD_Seguimiento_completa_-_Teleduc_080721&utm_medium=email)
+>[Gestión presupuestaria contabilidad gubernamental](https://teleduc.uc.cl/curso/gestion-presupuestaria-contabilidad-gubernamental-y-nicsp-en-el-sector-publico-chileno/?utm_source=sendinblue&utm_campaign=Envio_BBDD_Seguimiento_completa_-_Teleduc_080721&utm_medium=email)     
 Curso UC  (Revisar los contenidos)
 
 
->[Herramientas para el diseño de proyectos](https://teleduc.uc.cl/curso/herramientas-diseno-la-formulacion-proyectos/?utm_source=sendinblue&utm_campaign=Envio_BBDD_Seguimiento_completa_-_Teleduc_080721&utm_medium=email)
+>[Herramientas para el diseño de proyectos](https://teleduc.uc.cl/curso/herramientas-diseno-la-formulacion-proyectos/?utm_source=sendinblue&utm_campaign=Envio_BBDD_Seguimiento_completa_-_Teleduc_080721&utm_medium=email)     
 Curso UC  (Revisar los contenidos)
