@@ -6,3 +6,5 @@ Símbolos, caracteres, tutoriales y recursos de LaTex.
 
 >[Detexify](http://detexify.kirelabs.org/classify.html)    
 Identificador de símbolos y caracteres para Latex.
+
+https://www.rinconmatematico.com/instructivolatex/formulas.htm
