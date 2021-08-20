@@ -9,7 +9,7 @@
 * [Páginas de Patentes](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Páginas-de-Patentes)
 * [Páginas de Mercado y Emprendimiento](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Páginas-del-Mercado-y-de-Emprendimientos)
 * [Empresas de interés](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Empresas-de-inter%C3%A9s)
-* [Vigilancia Tecnológica]
+* [Vigilancia Tecnológica](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Vigilancia-Tecnol%C3%B3gica)
 
 ## Programación
 * [Python](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Python)
