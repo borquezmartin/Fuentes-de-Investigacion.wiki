@@ -7,6 +7,9 @@ Buscador de papers, incluye datos completos de citación, entre otros.
 >[Science Direct](https://www.sciencedirect.com)  
 Librería online de Ciencias Físicas e Ingeniería, Ciencias de la Vida, Ciencias de la Salud y Ciencias Sociales
 
+>[Connected Papers](https://www.connectedpapers.com/)    
+Pagína que muestra un mapa de las relaciones entre papers
+
 >[Repositorio UC](https://repositorio.uc.cl)  
 Repositorio de papers y documentos de la Pontificia Universidad Católica.
 
