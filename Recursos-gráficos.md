@@ -7,7 +7,7 @@ Plataforma para la creación de mapas conceptuales, canvas, entre otros.
 Herramienta de visualización de datos gratuita.
 
 >[Kumu](https://kumu.io/)    
-Herramienta para crear mapas y grafos a partir de bases de datos.
+Herramienta para crear mapas y grafos de relaciones. 
 
 
 Revisar:
