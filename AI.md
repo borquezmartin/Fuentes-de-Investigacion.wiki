@@ -1,1 +1,1 @@
-OpenAI (https://openai.com/blog/openai-api/) 
+> [OpenAI](https://openai.com/blog/openai-api/) 
