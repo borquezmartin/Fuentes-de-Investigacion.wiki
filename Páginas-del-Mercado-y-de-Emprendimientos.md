@@ -1,3 +1,5 @@
+>[eMarketer](https://www.emarketer.com/)
+
 >[Singularity University](https://su.org)
 
 >[Market Research](https://www.marketresearch.com)
