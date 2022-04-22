@@ -51,10 +51,10 @@ Librería para el análisis de datos.
 >[seaborn](https://seaborn.pydata.org/)       
 Librería para el análisis de datos.
 
+
 #### Librerias para APIs
 >[python-netflix](https://pypi.org/project/python-netflix/)       
 Librería para conectarse con la API de Netflix.
-
 
 #### Otras 
 
