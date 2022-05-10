@@ -1,3 +1,4 @@
+## Herramientas de búsqueda
 >[Sci-Hub](https://sci-hub.se)  
 Pirate website in the world to provide mass and public access to tens of millions of research papers
 
@@ -8,7 +9,14 @@ Buscador de papers, incluye datos completos de citación, entre otros.
 Librería online de Ciencias Físicas e Ingeniería, Ciencias de la Vida, Ciencias de la Salud y Ciencias Sociales
 
 >[Connected Papers](https://www.connectedpapers.com/)    
-Pagína que muestra un mapa de las relaciones entre papers
+Página que muestra un mapa de las relaciones entre papers
+
+>[SciELO](https://scielo.org/es/)   
+Libreria científica online
+
+>[Google Scholar](https://scholar.google.com)
+
+## Repositorios
 
 >[Repositorio UC](https://repositorio.uc.cl)  
 Repositorio de papers y documentos de la Pontificia Universidad Católica.
@@ -25,11 +33,6 @@ Repositorio de papers y documentos del MIT.
 >[Repositorio Stanford](https://library.stanford.edu/)       
 Repositorio de papers y documentos de Stanford.
 
-
->[SciELO](https://scielo.org/es/)   
-Libreria científica online
-
->[Google Scholar](https://scholar.google.com)
 
 ## Academic Journals
 
