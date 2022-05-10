@@ -26,10 +26,16 @@ Repositorio de papers y documentos del MIT.
 Repositorio de papers y documentos de Stanford.
 
 
->[Journal of Technology Managment & Innovation](https://www.jotmi.org/index.php/GT/index)  
-Revista de Innovación de la UAH (Universidad Alberto Hurtado)
-
 >[SciELO](https://scielo.org/es/)   
 Libreria científica online
 
 >[Google Scholar](https://scholar.google.com)
+
+## Academic Journals
+
+>[Journal of Technology Managment & Innovation](https://www.jotmi.org/index.php/GT/index)  
+Revista de Innovación de la UAH (Universidad Alberto Hurtado)
+
+>[INFOR: Information Systems and Operational Research](https://www.tandfonline.com/toc/tinf20/current)    
+Revista de investigación operativa y sistemas de información
+
