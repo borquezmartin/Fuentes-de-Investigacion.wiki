@@ -16,7 +16,7 @@
 * [R](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/R)
 * [Páginas web](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/P%C3%A1ginas-web)
 * [Patrones de diseño](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Patrones-de-dise%C3%B1o)
-* [Data Science](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/AI)
+* [Data Science](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Data-Science)
 
 ## Páginas de Interés
 * [Charlas](https://github.com/borquezmartin/Fuentes-de-Investigacion/wiki/Páginas-de-Interés-o-Divulgación)
